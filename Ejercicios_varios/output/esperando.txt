@@ -1,0 +1,15 @@
+codigo: 303 nombre: ALUMNO apellido: APELLIDO dni: 3015102 email: email@gmail.com activo: 0
+codigo: 837 nombre: ALUMNO apellido: APELLIDO dni: 3014613 email: email@gmail.com activo: 0
+codigo: 543 nombre: ALUMNO apellido: APELLIDO dni: 3018444 email: email@gmail.com activo: 0
+codigo: 902 nombre: ALUMNO apellido: APELLIDO dni: 3031419 email: email@gmail.com activo: 0
+codigo: 548 nombre: ALUMNO apellido: APELLIDO dni: 3015209 email: email@gmail.com activo: 0
+codigo: 973 nombre: ALUMNO apellido: APELLIDO dni: 3016203 email: email@gmail.com activo: 0
+codigo: 103 nombre: ALUMNO apellido: APELLIDO dni: 3012937 email: email@gmail.com activo: 0
+codigo: 656 nombre: ALUMNO apellido: APELLIDO dni: 3030268 email: email@gmail.com activo: 0
+codigo: 463 nombre: ALUMNO apellido: APELLIDO dni: 3019090 email: email@gmail.com activo: 0
+codigo: 327 nombre: ALUMNO apellido: APELLIDO dni: 3003390 email: email@gmail.com activo: 0
+codigo: 525 nombre: ALUMNO apellido: APELLIDO dni: 3003363 email: email@gmail.com activo: 0
+codigo: 216 nombre: ALUMNO apellido: APELLIDO dni: 3015315 email: email@gmail.com activo: 0
+codigo: 156 nombre: ALUMNO apellido: APELLIDO dni: 3023722 email: email@gmail.com activo: 0
+codigo: 231 nombre: ALUMNO apellido: APELLIDO dni: 3018463 email: email@gmail.com activo: 0
+codigo: 675 nombre: ALUMNO apellido: APELLIDO dni: 3025490 email: email@gmail.com activo: 0

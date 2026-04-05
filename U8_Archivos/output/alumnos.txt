@@ -1,0 +1,2 @@
+Legajo: 29 Nombre: asd Edad: 23 nota <1> : 2  nota <2> : 2  nota <3> : 2 Promedio: 2.00
+Legajo: 3 Nombre: asd Edad: 1 nota <1> : 6  nota <2> : 7  nota <3> : 3 Promedio: 5.33

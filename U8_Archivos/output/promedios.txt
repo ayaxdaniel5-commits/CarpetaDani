@@ -1,0 +1,2 @@
+legajo: 41 nota 1: 10, nota 2: 10, promedio: 10.00
+legajo: 23 nota 1: 3, nota 2: 2, promedio: 2.50

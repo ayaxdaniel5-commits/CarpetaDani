@@ -1,0 +1,8 @@
+{
+    "files.associations": {
+        "time.h": "c",
+        "palabras.h": "c",
+        "stdlib.h": "c",
+        "PARCIALPRUEBA.C": "cpp"
+    }
+}

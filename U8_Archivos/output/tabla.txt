@@ -1,0 +1,2 @@
+Equipo: river,Jugados: 20,Ganados: 20,Puntos: 3
+Equipo: boca,Jugados: 20,Ganados: 20,Puntos: 60
